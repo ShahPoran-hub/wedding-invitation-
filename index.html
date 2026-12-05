@@ -10,19 +10,19 @@
 <meta name="theme-color" content="#4a0e18">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Galada&family=Hind+Siliguri:wght@400;500;600&family=Tiro+Bangla&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: tender, formal, festive; a family letter, not a webpage.
    IDEA: a hand-delivered chiti — a hanging paper scroll on wooden rods, tied with a maroon ribbon and a wax seal.
    PICTURE: the scroll itself; it unrolls from the middle when the seal is touched, then the paper scrolls between its rods.
-   COLOUR and TYPE: deep maroon field with a faint gold jaal, aged parchment, maroon ink and old gold; Galada for names, Tiro Bangla for the letter, Aref Ruqaa / Amiri for Arabic.
+   COLOUR and TYPE: deep maroon field with a faint gold jaal, aged parchment, maroon ink and old gold; Shonar Bangla for all Bangla (Noto Serif Bengali where it is not installed), Aref Ruqaa / Amiri for Arabic.
    LAYOUT: one centred scroll, one column of letter text; sections follow the printed card's order. */
-:root{color-scheme:light dark;--bg:light-dark(#4f1019,#1d070b);--bg2:light-dark(#2e070d,#0f0305);--cream:#fbefd6;--gold:#a87724;--goldl:#e8c77f;--ink:#3a2315;--soft:#6b4a33;--maroon:#7b1e2a;--paper:light-dark(#f4e3bf,#ead6a9);--rod:28px}
+:root{color-scheme:light dark;--bg:light-dark(#4f1019,#1d070b);--bg2:light-dark(#2e070d,#0f0305);--cream:#fbefd6;--gold:#a87724;--goldl:#e8c77f;--ink:#3a2315;--soft:#6b4a33;--maroon:#7b1e2a;--paper:light-dark(#f4e3bf,#ead6a9);--rod:28px;--bn:"Shonar Bangla","ShonarBangla","Noto Serif Bengali",serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html,body{height:100%}
-body{margin:0;overflow:hidden;color:var(--ink);font:17px/1.85 "Tiro Bangla","Noto Serif Bengali",serif;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cg fill='none' stroke='%23e8c77f' stroke-opacity='.13'%3E%3Cpath d='M36 0C36 16 20 20 20 36S36 56 36 72M36 0C36 16 52 20 52 36S36 56 36 72M0 36C16 36 20 20 36 20S56 36 72 36M0 36C16 36 20 52 36 52S56 36 72 36'/%3E%3Ccircle cx='36' cy='36' r='2.5'/%3E%3C/g%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 40%,var(--bg),var(--bg2) 85%);background-attachment:fixed}
+body{margin:0;overflow:hidden;color:var(--ink);font:17px/1.85 var(--bn);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cg fill='none' stroke='%23e8c77f' stroke-opacity='.13'%3E%3Cpath d='M36 0C36 16 20 20 20 36S36 56 36 72M36 0C36 16 52 20 52 36S36 56 36 72M0 36C16 36 20 20 36 20S56 36 72 36M0 36C16 36 20 52 36 52S56 36 72 36'/%3E%3Ccircle cx='36' cy='36' r='2.5'/%3E%3C/g%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 40%,var(--bg),var(--bg2) 85%);background-attachment:fixed}
 h1,h2,p{margin:0}
 button,input,textarea{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -55,8 +55,8 @@ button,input,textarea{font:inherit;color:inherit}
 .intro{position:fixed;inset:0;z-index:6;display:grid;grid-template-rows:1fr 220px 1fr;padding:0 20px;text-align:center;color:var(--cream);pointer-events:none;transition:opacity .6s}
 .intro .top{align-self:end;padding-bottom:6px}
 .intro .bot{align-self:start;padding-top:10px}
-.k{font:500 15px/1.5 "Hind Siliguri",sans-serif;color:var(--goldl)}
-.cover-h{font:clamp(32px,8.5vw,46px)/1.15 Galada,serif;text-wrap:balance;margin-top:4px}
+.k{font:500 15px/1.5 var(--bn);color:var(--goldl)}
+.cover-h{font:700 clamp(32px,8.5vw,46px)/1.15 var(--bn);text-wrap:balance;margin-top:4px}
 .cover-d{font-size:16px;margin-bottom:4px}
 .opened .intro{opacity:0}
 </style>
@@ -73,15 +73,15 @@ button,input,textarea{font:inherit;color:inherit}
 .orn{display:block;width:min(220px,64%);height:20px;margin:10px auto;color:var(--gold)}
 .hero{text-align:center;padding-bottom:10px}
 .bis{font:400 clamp(26px,6.4vw,34px)/1.6 "Aref Ruqaa",Amiri,serif;color:var(--maroon)}
-h1{font:clamp(32px,7.6vw,46px)/1.2 Galada,serif;color:var(--maroon);text-wrap:balance}
+h1{font:700 clamp(32px,7.6vw,46px)/1.2 var(--bn);color:var(--maroon);text-wrap:balance}
 .arch{position:relative;width:min(330px,88%);aspect-ratio:300/340;margin:18px auto 6px}
 .arch svg{position:absolute;inset:0;width:100%;height:100%}
 .names{position:absolute;inset:31% 9% 9%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
-.role{font:500 14px/1.4 "Hind Siliguri",sans-serif;color:var(--soft)}
-.nm{font:clamp(24px,6vw,34px)/1.2 Galada,serif;color:var(--maroon);text-wrap:balance}
-.amp{display:grid;place-items:center;width:40px;height:40px;margin:8px 0;border-radius:50%;border:1px solid var(--gold);color:var(--gold);font:22px/1 Galada,serif}
+.role{font:500 14px/1.4 var(--bn);color:var(--soft)}
+.nm{font:700 clamp(24px,6vw,34px)/1.2 var(--bn);color:var(--maroon);text-wrap:balance}
+.amp{display:grid;place-items:center;width:40px;height:40px;margin:8px 0;border-radius:50%;border:1px solid var(--gold);color:var(--gold);font:700 22px/1 var(--bn)}
 .when{display:inline-block;margin-top:8px;padding:6px 18px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);font-size:17px;color:var(--maroon);white-space:nowrap}
-.hint{margin-top:18px;font:500 14px/1.4 "Hind Siliguri",sans-serif;color:var(--soft)}
+.hint{margin-top:18px;font:500 14px/1.4 var(--bn);color:var(--soft)}
 .hint svg{display:block;margin:4px auto 0;width:18px;height:18px;animation:bob 1.8s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(5px)}}
 @media (max-width:420px){.when{font-size:15px;padding:6px 10px}}
@@ -123,16 +123,16 @@ h1{font:clamp(32px,7.6vw,46px)/1.2 Galada,serif;color:var(--maroon);text-wrap:ba
 
 <style>
 .sec{padding:34px 0 8px}
-h2{font:clamp(28px,6.4vw,36px)/1.25 Galada,serif;color:var(--maroon);text-align:center;text-wrap:balance}
+h2{font:700 clamp(28px,6.4vw,36px)/1.25 var(--bn);color:var(--maroon);text-align:center;text-wrap:balance}
 .letter p{margin-top:12px;text-align:justify;text-wrap:pretty}
 @media (max-width:560px){.letter p,.closing p{text-align:start!important}}
 .letter .dear{font-size:19px;color:var(--maroon);margin-top:0}
-.hl{color:var(--maroon);font-weight:400;font-family:Galada,serif;font-size:1.15em;white-space:nowrap}
+.hl{color:var(--maroon);font-weight:700;font-family:var(--bn);font-size:1.05em;white-space:nowrap}
 .verse{text-align:center}
 .ar{font:400 clamp(19px,4.6vw,26px)/2 Amiri,serif;color:var(--maroon);margin-top:6px}
 .tr{margin:10px auto 0;max-width:34em;color:var(--soft);font-size:16px}
 .tr b{font-weight:400;color:var(--maroon)}
-.ref{font:500 14px/1.5 "Hind Siliguri",sans-serif;color:var(--gold);margin-top:6px}
+.ref{font:500 14px/1.5 var(--bn);color:var(--gold);margin-top:6px}
 </style>
     <section class="sec letter rv">
      <p class="dear" id="dear">সুধী,</p>
@@ -154,10 +154,10 @@ h2{font:clamp(28px,6.4vw,36px)/1.25 Galada,serif;color:var(--maroon);text-align:
 .row:last-child{border-bottom:0}
 .ic{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--maroon);color:var(--cream)}
 .ic svg{width:22px;height:22px}
-.lbl{display:block;font:500 14px/1.4 "Hind Siliguri",sans-serif;color:var(--soft)}
+.lbl{display:block;font:500 14px/1.4 var(--bn);color:var(--soft)}
 .val{display:block;font-size:19px;line-height:1.5;color:var(--ink)}
 .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;border:1.5px solid var(--maroon);background:var(--maroon);color:var(--cream);font:600 16px/1.2 "Hind Siliguri",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;border:1.5px solid var(--maroon);background:var(--maroon);color:var(--cream);font:600 16px/1.2 var(--bn);text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
 .btn svg{width:18px;height:18px}
 .btn:hover{background:#5e1520}
 .btn.ghost{background:transparent;color:var(--maroon)}
@@ -166,7 +166,7 @@ h2{font:clamp(28px,6.4vw,36px)/1.25 Galada,serif;color:var(--maroon);text-align:
 .cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,2.5vw,18px);max-width:440px;margin:18px auto 0}
 .cell{text-align:center}
 .num{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;border:1.5px solid var(--gold);box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 6px rgba(168,119,36,.45);font-size:clamp(24px,6.5vw,34px);line-height:1;color:var(--maroon);font-variant-numeric:tabular-nums}
-.unit{display:block;margin-top:6px;font:500 14px/1.3 "Hind Siliguri",sans-serif;color:var(--soft)}
+.unit{display:block;margin-top:6px;font:500 14px/1.3 var(--bn);color:var(--soft)}
 .done-msg{margin-top:14px;text-align:center;font-size:19px;color:var(--maroon)}
 </style>
     <section class="sec rv" id="details">
@@ -192,7 +192,7 @@ h2{font:clamp(28px,6.4vw,36px)/1.25 Galada,serif;color:var(--maroon);text-align:
 
 <style>
 .map-art{display:block;width:100%;height:auto;margin-top:16px;border-radius:14px}
-.venue-name{margin-top:14px;text-align:center;font:clamp(24px,5.6vw,30px)/1.3 Galada,serif;color:var(--maroon)}
+.venue-name{margin-top:14px;text-align:center;font:700 clamp(24px,5.6vw,30px)/1.3 var(--bn);color:var(--maroon)}
 .venue-sub{text-align:center;color:var(--soft)}
 .map{margin-top:16px;border-radius:14px;overflow:hidden;border:1.5px solid var(--gold);aspect-ratio:4/3;max-height:340px;width:100%}
 .map iframe{display:block;width:100%;height:100%;border:0}
@@ -204,11 +204,11 @@ h2{font:clamp(28px,6.4vw,36px)/1.25 Galada,serif;color:var(--maroon);text-align:
       <g fill="none" stroke="#e2c99a" stroke-linecap="round"><path d="M0 128C70 120 120 72 196 80S290 50 320 40" stroke-width="12"/><path d="M70 0C78 50 112 110 100 170" stroke-width="9"/><path d="M230 170C236 130 262 110 320 104" stroke-width="7"/></g>
       <path d="M28 158C70 150 92 120 130 112S196 112 222 104" fill="none" stroke="#7b1e2a" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round"/>
       <circle cx="28" cy="158" r="4" fill="#7b1e2a"/>
-      <g transform="translate(46 44)" fill="#a87724"><path d="M0-22L5-5 22 0 5 5 0 22-5 5-22 0-5-5z" fill-opacity=".3"/><path d="M0-22L4 0 0 22-4 0z"/><text y="-26" text-anchor="middle" font-size="11" font-family="Hind Siliguri,sans-serif">উ</text></g>
+      <g transform="translate(46 44)" fill="#a87724"><path d="M0-22L5-5 22 0 5 5 0 22-5 5-22 0-5-5z" fill-opacity=".3"/><path d="M0-22L4 0 0 22-4 0z"/><text y="-26" text-anchor="middle" font-size="11" font-family="Shonar Bangla, Noto Serif Bengali, serif">উ</text></g>
       <ellipse cx="236" cy="104" rx="12" ry="4" fill="#3a2315" fill-opacity=".25"/>
       <path d="M236 102c-10-12-16-20-16-28a16 16 0 0 1 32 0c0 8-6 16-16 28z" fill="#7b1e2a"/><circle cx="236" cy="74" r="6" fill="#e8c77f"/>
       <rect x="160" y="16" width="152" height="26" rx="13" fill="#fbf3df" stroke="#a87724"/>
-      <text x="236" y="34" text-anchor="middle" font-size="14" fill="#7b1e2a" font-family="Tiro Bangla,serif">পিএসসি কনভেনশন হল</text>
+      <text x="236" y="34" text-anchor="middle" font-size="14" fill="#7b1e2a" font-family="Shonar Bangla, Noto Serif Bengali, serif">পিএসসি কনভেনশন হল</text>
      </svg>
      <p class="venue-name">পিএসসি কনভেনশন হল</p>
      <p class="venue-sub">নীচতলা (গ্রাউন্ড ফ্লোর) · মিরপুর-১৪, ঢাকা</p>
@@ -222,27 +222,27 @@ h2{font:clamp(28px,6.4vw,36px)/1.25 Galada,serif;color:var(--maroon);text-align:
 <style>
 .lead{text-align:center;color:var(--soft);margin-top:6px}
 .form{margin-top:18px;display:grid;gap:18px}
-.f>label,.f>.q{display:block;margin-bottom:6px;font:600 15px/1.4 "Hind Siliguri",sans-serif;color:var(--ink)}
+.f>label,.f>.q{display:block;margin-bottom:6px;font:600 15px/1.4 var(--bn);color:var(--ink)}
 .req{color:var(--maroon)}
-.inp{width:100%;min-height:48px;padding:11px 14px;border-radius:12px;border:1.5px solid #c9a46a;background:rgba(255,252,243,.75);font:16px/1.5 "Hind Siliguri",sans-serif;color:var(--ink)}
+.inp{width:100%;min-height:48px;padding:11px 14px;border-radius:12px;border:1.5px solid #c9a46a;background:rgba(255,252,243,.75);font:16px/1.5 var(--bn);color:var(--ink)}
 textarea.inp{min-height:96px;resize:vertical}
 .inp:focus{outline:2px solid var(--maroon);outline-offset:1px;border-color:var(--maroon)}
 .pills{display:flex;flex-wrap:wrap;gap:8px}
 .pill{position:relative;flex:1 1 auto}
 .pill input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
-.pill span{display:flex;align-items:center;justify-content:center;min-height:46px;padding:8px 14px;border-radius:12px;border:1.5px solid #c9a46a;background:rgba(255,252,243,.6);font:500 15px/1.35 "Hind Siliguri",sans-serif;text-align:center;transition:background .2s,color .2s}
+.pill span{display:flex;align-items:center;justify-content:center;min-height:46px;padding:8px 14px;border-radius:12px;border:1.5px solid #c9a46a;background:rgba(255,252,243,.6);font:500 15px/1.35 var(--bn);text-align:center;transition:background .2s,color .2s}
 .pill input:checked+span{background:var(--maroon);border-color:var(--maroon);color:var(--cream)}
 .pill input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
 .seg .pill{flex:1 1 0}
-.err{display:block;margin-top:4px;font:500 14px/1.4 "Hind Siliguri",sans-serif;color:#a3192b}
+.err{display:block;margin-top:4px;font:500 14px/1.4 var(--bn);color:#a3192b}
 .err:empty{display:none}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.note{padding:12px 14px;border-radius:12px;background:rgba(123,30,42,.08);border:1px solid rgba(123,30,42,.25);font:15px/1.6 "Hind Siliguri",sans-serif}
+.note{padding:12px 14px;border-radius:12px;background:rgba(123,30,42,.08);border:1px solid rgba(123,30,42,.25);font:15px/1.6 var(--bn)}
 .note a{color:var(--maroon);font-weight:600}
 .send{width:100%}
 .btn[disabled]{opacity:.7;cursor:wait}
 .thanks{margin-top:18px;text-align:center}
-.stamp{display:grid;place-items:center;width:150px;height:150px;margin:0 auto;border-radius:50%;border:3px double var(--maroon);color:var(--maroon);transform:rotate(-8deg);font:22px/1.3 Galada,serif;padding:18px}
+.stamp{display:grid;place-items:center;width:150px;height:150px;margin:0 auto;border-radius:50%;border:3px double var(--maroon);color:var(--maroon);transform:rotate(-8deg);font:700 22px/1.3 var(--bn);padding:18px}
 .thanks p{margin-top:14px}
 </style>
     <section class="sec rv" id="rsvp">
@@ -253,12 +253,12 @@ textarea.inp{min-height:96px;resize:vertical}
       <div class="f"><label for="f-name">আপনার নাম <span class="req">*</span></label><input class="inp" id="f-name" autocomplete="name" maxlength="80"><span class="err" id="e-name"></span></div>
       <div class="f"><label for="f-phone">মোবাইল নম্বর <span class="req">*</span></label><input class="inp" id="f-phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="০১XXXXXXXXX"><span class="err" id="e-phone"></span></div>
       <div class="f" role="radiogroup" aria-labelledby="q-att"><span class="q" id="q-att">আপনি কি আসছেন? <span class="req">*</span></span>
-       <div class="pills"><label class="pill"><input type="radio" name="attending" value="Yes"><span>ইনশাআল্লাহ, আসছি</span></label><label class="pill"><input type="radio" name="attending" value="No"><span>দুঃখিত, আসতে পারছি না</span></label></div><span class="err" id="e-att"></span></div>
+       <div class="pills"><label class="pill"><input type="radio" name="attending" value="Yes"><span>ইনশাআল্লাহ, আসছি</span></label><label class="pill"><input type="radio" name="attending" value="No"><span>আসতে না পারলেও নতুন জীবনের জন্য অনেক শুভকামনা</span></label></div><span class="err" id="e-att"></span></div>
       <div class="f" id="guestRow" role="radiogroup" aria-labelledby="q-g"><span class="q" id="q-g">মোট অতিথি (আপনিসহ)</span>
        <div class="pills seg" id="guests"></div></div>
       <div class="f"><label for="f-wish">নবদম্পতির জন্য দোয়া ও শুভকামনা</label><textarea class="inp" id="f-wish" maxlength="1000" placeholder="আপনার দোয়া লিখুন…"></textarea></div>
       <div class="hp" aria-hidden="true"><label for="f-web">ওয়েবসাইট</label><input id="f-web" tabindex="-1" autocomplete="off"></div>
-      <p class="note" id="fail" hidden>এই মুহূর্তে অনলাইনে উত্তর পাঠানো যাচ্ছে না। অনুগ্রহ করে একটু পরে আবার চেষ্টা করুন, অথবা ফোনে জানান: <a href="tel:01719204927">০১৭১৯২০৪৯২৭</a>, <a href="tel:01794285761">০১৭৯৪২৮৫৭৬১</a></p>
+      <p class="note" id="fail" hidden>এই মুহূর্তে অনলাইনে উত্তর পাঠানো যাচ্ছে না। অনুগ্রহ করে একটু পরে আবার চেষ্টা করুন, অথবা ফোনে জানান: <a href="tel:01794285761">০১৭৯৪২৮৫৭৬১</a></p>
       <button class="btn send" id="sendBtn" type="submit">উত্তর পাঠান</button>
      </form>
      <div class="thanks" id="thanks" hidden>
@@ -272,7 +272,6 @@ textarea.inp{min-height:96px;resize:vertical}
 .closing p{margin-top:12px;text-align:justify;text-wrap:pretty}
 .sign{margin:22px 0 0 auto;width:max-content;max-width:100%;text-align:center;line-height:1.7}
 .closing .sign p{text-align:center!important;margin-top:0}
-.sign .fam{color:var(--soft)}
 .sign .who{font-size:19px;color:var(--maroon)}
 .contacts{display:grid;gap:10px;margin-top:22px}
 .ct{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;padding:10px 14px;border:1px solid rgba(168,119,36,.55);border-radius:14px;background:rgba(255,250,236,.45)}
@@ -280,21 +279,19 @@ textarea.inp{min-height:96px;resize:vertical}
 .ct .links{display:flex;gap:8px}
 .ct .btn{min-height:44px;padding:8px 14px;font-size:15px}
 .foot{margin-top:34px;padding-top:18px;text-align:center;border-top:1px solid rgba(168,119,36,.5)}
-.foot .cn{font:clamp(26px,6vw,32px)/1.3 Galada,serif;color:var(--maroon);margin-top:10px}
-.foot small{display:block;font:14px/1.5 "Hind Siliguri",sans-serif;color:var(--soft)}
+.foot .cn{font:700 clamp(26px,6vw,32px)/1.3 var(--bn);color:var(--maroon);margin-top:10px}
+.foot small{display:block;font:14px/1.5 var(--bn);color:var(--soft)}
 </style>
     <section class="sec closing rv">
      <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
      <p>পরিশেষে, আমাদের পরিবারের একজন আপনজন হিসেবে আপনার/আপনাদের সানুগ্রহ উপস্থিতি একান্তভাবে কাম্য। আপনার/আপনাদের উপস্থিতি, দোয়া ও আন্তরিক শুভকামনায় আমাদের এই আনন্দঘন আয়োজন পরিপূর্ণতা লাভ করবে ইনশাআল্লাহ।</p>
      <div class="sign">
       <p>ইতি,</p>
-      <p class="fam">খন্দকার বাড়ীর পক্ষে</p>
       <p class="who">মোঃ মহিউদ্দিন খন্দকার</p>
       <p>ও</p>
       <p class="who">মাকসুদা আক্তার</p>
      </div>
      <div class="contacts">
-      <div class="ct"><span class="no">০১৭১৯২০৪৯২৭</span><span class="links"><a class="btn" href="tel:01719204927"><svg><use href="#i-phone"/></svg>কল</a><a class="btn ghost" href="https://wa.me/8801719204927" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>হোয়াটসঅ্যাপ</a></span></div>
       <div class="ct"><span class="no">০১৭৯৪২৮৫৭৬১</span><span class="links"><a class="btn" href="tel:01794285761"><svg><use href="#i-phone"/></svg>কল</a><a class="btn ghost" href="https://wa.me/8801794285761" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>হোয়াটসঅ্যাপ</a></span></div>
      </div>
     </section>
@@ -354,7 +351,7 @@ textarea.inp{min-height:96px;resize:vertical}
 /* ======== SETTINGS ======== */
 const CONFIG = {
   // Paste your Google Apps Script Web App URL (ends in /exec) between the quotes:
-  rsvpEndpoint: '',
+  rsvpEndpoint: 'https://script.google.com/macros/s/AKfycbz-Z8m7K01NI7fSjBmcYfBb8C5LIrdGVYqgIYOIrMwrTQ9OQGCrM8PNqIcfpN5QVD4WYw/exec',
   eventTime: new Date('2026-12-18T19:00:00+06:00')
 };
 /* ========================== */
@@ -410,7 +407,7 @@ tick(); timer = setInterval(tick, 1000);
 $('#calBtn').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
   + '&text=' + encodeURIComponent('খন্দকার শাহ পরান ও তানভিন ফারহানার বিবাহ')
   + '&dates=20261218T130000Z/20261218T170000Z'
-  + '&details=' + encodeURIComponent('শুভবিবাহের সাদর নিমন্ত্রণ · খন্দকার বাড়ী')
+  + '&details=' + encodeURIComponent('শুভবিবাহের সাদর নিমন্ত্রণ · পিএসসি কনভেনশন হল (নীচতলা), মিরপুর-১৪, ঢাকা')
   + '&location=' + encodeURIComponent('PSC Convention Hall (Ground Floor), Mirpur-14, Dhaka');
 
 /* Live map + share buttons only when opened as a normal website */
@@ -475,7 +472,7 @@ form.addEventListener('submit', async e => {
     try { localStorage.setItem('rsvp-shahporan-tanvin', JSON.stringify({ name, attending, at: Date.now() })); } catch (x) {}
     $('#thanksMsg').textContent = attending === 'Yes'
       ? name + ', আপনার উত্তর আমাদের কাছে পৌঁছেছে। ১৮ ডিসেম্বর আপনার সঙ্গে দেখা হওয়ার অপেক্ষায় রইলাম, ইনশাআল্লাহ।'
-      : name + ', আপনার উত্তর আমাদের কাছে পৌঁছেছে। আপনার দোয়া নবদম্পতির সঙ্গে থাকবে, ইনশাআল্লাহ।';
+      : name + ', আপনার শুভকামনা আমাদের কাছে পৌঁছেছে। আপনার দোয়া নবদম্পতির সঙ্গে থাকবে, ইনশাআল্লাহ।';
     form.hidden = true; $('#prev').hidden = true; $('#thanks').hidden = false;
     $('#thanks').scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
   } catch (err) {
